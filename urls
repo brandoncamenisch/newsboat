@@ -1,0 +1,295 @@
+http://blog.brandoncamenisch.com/rss.xml
+
+########################################
+# 🧠 CORE INFRA / DEVOPS / SCALE
+########################################
+https://lwn.net/headlines/rss "infra kernel"
+https://www.phoronix.com/rss.php "infra performance"
+https://blog.cloudflare.com/rss/ "infra edge"
+https://aws.amazon.com/blogs/aws/feed/ "infra aws"
+https://kubernetes.io/feed.xml "infra k8s"
+https://www.hashicorp.com/blog/feed.xml "infra iac"
+https://engineering.fb.com/feed/ "infra scale"
+#https://netflixtechblog.com/feed "infra scale"
+https://stripe.com/blog/feed.rss "infra payments"
+
+########################################
+# 🐧 ARCH / LINUX / LOW LEVEL
+########################################
+https://archlinux.org/feeds/news/ "linux arch"
+https://archlinux.org/feeds/packages/ "linux arch"
+https://kernel.org/feeds/kdist.xml "linux kernel"
+#https://kernel.org/feeds/kdist-stable.xml "linux kernel"
+https://planet.archlinux.org/rss20.xml "linux arch community"
+https://distrowatch.com/news/dwd.xml "linux distro"
+
+########################################
+# 🔐 SECURITY / OFFENSIVE / CVE
+########################################
+https://feeds.feedburner.com/TheHackersNews "security news"
+https://www.darkreading.com/rss.xml "security enterprise"
+https://www.bleepingcomputer.com/feed/ "security incidents"
+https://krebsonsecurity.com/feed/ "security deep"
+https://www.schneier.com/feed/atom/ "security theory"
+#https://portswigger.net/daily-swig/rss "security web"
+https://www.cisa.gov/news.xml "security gov"
+https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml "security cve"
+
+########################################
+# 🧪 AI / ML / AGENTS / RESEARCH
+########################################
+#https://arxiv.org/rss/cs.AI "ai research"
+#https://arxiv.org/rss/cs.LG "ai research"
+#https://arxiv.org/rss/cs.CL "ai nlp"
+https://huggingface.co/blog/feed.xml "ai applied"
+#https://www.assemblyai.com/blog/rss/ "ai applied"
+https://openai.com/blog/rss.xml "ai applied"
+https://deepmind.google/blog/rss.xml "ai research"
+
+########################################
+# 💰 MARKETS / QUANT / CRYPTO
+########################################
+#https://www.zerohedge.com/fullrss2.xml "markets macro"
+https://feeds.bloomberg.com/markets/news.rss "markets"
+https://www.ft.com/?format=rss "markets"
+https://www.marketwatch.com/rss/topstories "markets"
+https://www.coindesk.com/arc/outboundfeeds/rss/ "crypto"
+https://cointelegraph.com/rss "crypto"
+https://messari.io/rss "crypto research"
+
+########################################
+# 🧠 HIGH-SIGNAL ENGINEERING THINKING
+########################################
+https://danluu.com/atom.xml "eng deep"
+https://martinfowler.com/feed.atom "eng architecture"
+https://jvns.ca/atom.xml "eng learning"
+https://overreacted.io/rss.xml "eng frontend"
+#https://sre.google/workbook/feed.xml "eng sre"
+https://queue.acm.org/rss/feeds/queuecontent.xml "eng research"
+
+########################################
+# 🧰 SELF-HOSTED / OSS / DISCOVERY
+########################################
+https://selfh.st/rss/ "selfhosted"
+#https://github.com/trending.atom "oss trending"
+https://lobste.rs/rss "oss discussion"
+https://news.ycombinator.com/rss "oss hn"
+
+########################################
+# 🧪 REDDIT (RSS HACK — HIGH VALUE SUBS)
+########################################
+https://www.reddit.com/r/selfhosted/.rss "reddit selfhosted"
+https://www.reddit.com/r/homelab/.rss "reddit homelab"
+https://www.reddit.com/r/devops/.rss "reddit devops"
+https://www.reddit.com/r/netsec/.rss "reddit security"
+https://www.reddit.com/r/algotrading/.rss "reddit quant"
+https://www.reddit.com/r/MachineLearning/.rss "reddit ai"
+
+########################################
+# 🕵️ UNDERGROUND / HACKER / EXPLOIT
+########################################
+https://hackaday.com/blog/feed/ "hack diy"
+https://null-byte.wonderhowto.com/rss/ "hack offensive"
+https://www.exploit-db.com/rss.xml "hack exploits"
+#https://feeds.feedburner.com/packetstormsecurity "hack exploits"
+
+########################################
+# ⚡ AUTOMATION / API / SAAS
+########################################
+#https://n8n.io/blog/rss.xml "automation"
+#https://zapier.com/blog/feed/ "automation"
+#https://www.postman.com/blog/rss/ "api"
+#https://apisyouwonthate.com/feed.xml "api"
+
+########################################
+# 🚀 GITHUB RELEASE TRACKING (CRITICAL)
+########################################
+https://github.com/kubernetes/kubernetes/releases.atom "gh k8s"
+https://github.com/argoproj/argo-cd/releases.atom "gh gitops"
+https://github.com/fluxcd/flux2/releases.atom "gh gitops"
+https://github.com/akuity/kargo/releases.atom "gh gitops"
+https://github.com/ollama/ollama/releases.atom "gh ai"
+https://github.com/prometheus/prometheus/releases.atom "gh monitoring"
+https://github.com/grafana/grafana/releases.atom "gh monitoring"
+https://github.com/crossplane/crossplane/releases.atom "gh iac"
+https://github.com/cilium/cilium/releases.atom "gh networking"
+https://github.com/open-telemetry/opentelemetry-collector/releases.atom "gh otel"
+https://github.com/cert-manager/cert-manager/releases.atom "gh platform"
+https://github.com/external-secrets/external-secrets/releases.atom "gh secrets"
+https://github.com/backstage/backstage/releases.atom "gh idp"
+https://github.com/dagger/dagger/releases.atom "gh cicd"
+
+########################################
+# 🏗️ PLATFORM ENGINEERING / IDP
+########################################
+https://www.cncf.io/blog/feed/ "platform cncf"
+https://platformengineering.org/blog/rss.xml "platform community"
+https://backstage.io/blog/rss.xml "platform idp"
+https://humanitec.com/blog/rss "platform idp"
+
+########################################
+# 🔭 OBSERVABILITY
+########################################
+https://www.honeycomb.io/blog/rss "platform o11y"
+https://opentelemetry.io/blog/index.xml "platform otel"
+https://grafana.com/blog/news/index.xml "platform monitoring"
+
+########################################
+# 🐝 EBPF / NETWORKING / CILIUM
+########################################
+https://cilium.io/blog/rss.xml "platform networking"
+https://ebpf.io/blog/rss.xml "platform ebpf"
+https://isovalent.com/blog/index.xml "platform ebpf"
+
+########################################
+# ⚙️ NEXT-GEN CI/CD
+########################################
+https://dagger.io/blog/rss.xml "platform cicd"
+https://earthly.dev/blog/rss.xml "platform cicd"
+
+########################################
+# 🔐 POLICY / SUPPLY CHAIN SECURITY
+########################################
+https://blog.sigstore.dev/feed "platform supply-chain"
+https://kyverno.io/blog/index.xml "platform policy"
+https://blog.openpolicyagent.org/feed "platform policy"
+
+########################################
+# 🏢 PLATFORM-HEAVY ENGINEERING BLOGS
+########################################
+https://engineering.atspotify.com/feed/ "eng spotify"
+https://eng.uber.com/feed/ "eng uber"
+https://engineering.linkedin.com/blog.rss.html "eng linkedin"
+https://shopify.engineering/blog.atom "eng shopify"
+
+########################################
+# 💸 FINOPS / CLOUD COST
+########################################
+https://www.finops.org/news/feed/ "platform finops"
+https://www.infracost.io/blog/rss.xml "platform finops"
+
+########################################
+# 🧬 BONUS: CUSTOM SEARCH FEEDS (POWER MOVE)
+########################################
+# Hacker News AI
+https://hnrss.org/newest?q=ai "custom ai"
+
+# Hacker News Kubernetes
+https://hnrss.org/newest?q=kubernetes "custom k8s"
+
+# Hacker News Trading
+https://hnrss.org/newest?q=trading "custom quant"
+
+# Hacker News Platform Engineering
+https://hnrss.org/newest?q=platform+engineering "custom platform"
+
+# Hacker News Internal Developer Portal
+https://hnrss.org/newest?q=internal+developer+portal "custom idp"
+
+# Hacker News eBPF
+https://hnrss.org/newest?q=ebpf "custom ebpf"
+
+# Hacker News OpenTelemetry
+https://hnrss.org/newest?q=opentelemetry "custom otel"
+
+# Reddit search (AI agents)
+https://www.reddit.com/search.rss?q=ai+agents&sort=new "custom ai"
+
+# Reddit search (zero-day / exploits)
+https://www.reddit.com/search.rss?q=zero+day+exploit&sort=new "custom security"
+
+########################################
+# 💼 REMOTE JOBS — DEVOPS / PLATFORM / AI
+########################################
+
+# General remote engineering (high signal)
+https://weworkremotely.com/remote-jobs.rss "jobs remote"
+https://remoteok.com/remote-devops-jobs.rss "jobs devops"
+https://remoteok.com/remote-backend-jobs.rss "jobs backend"
+https://remoteok.com/remote-engineer-jobs.rss "jobs engineer"
+
+# DevOps / Platform specific
+https://remoteok.com/remote-devops+engineer-jobs.rss "jobs devops"
+https://remoteok.com/remote-site-reliability-engineer-sre-jobs.rss "jobs sre"
+https://remoteok.com/remote-platform-engineer-jobs.rss "jobs platform"
+
+########################################
+# 🧠 AI / INFRA / GPU / ML ROLES
+########################################
+
+https://remoteok.com/remote-ai-jobs.rss "jobs ai"
+https://remoteok.com/remote-machine-learning-jobs.rss "jobs ml"
+https://remoteok.com/remote-data-engineer-jobs.rss "jobs data"
+
+########################################
+# 🪙 CRYPTO / WEB3 / DEFI
+########################################
+
+https://cryptojobslist.com/rss "jobs crypto"
+https://jobs.ashbyhq.com/aave/rss.xml "jobs crypto defi"
+https://jobs.ashbyhq.com/coinbase/rss.xml "jobs crypto infra"
+https://jobs.ashbyhq.com/chainlink/rss.xml "jobs crypto infra"
+https://jobs.ashbyhq.com/offchainlabs/rss.xml "jobs crypto infra"
+
+########################################
+# 🏢 HIGH-QUALITY COMPANY FEEDS (DIRECT)
+########################################
+
+# n8n (you already applied here)
+https://jobs.ashbyhq.com/n8n/rss.xml "jobs automation"
+
+# Stripe (infra heavy)
+https://stripe.com/jobs/feed.rss "jobs payments infra"
+
+# Cloudflare (your vibe)
+https://boards.greenhouse.io/cloudflare/rss.xml "jobs edge infra"
+
+# Datadog (observability)
+https://boards.greenhouse.io/datadog/rss.xml "jobs observability"
+
+# Vercel (platform)
+https://boards.greenhouse.io/vercel/rss.xml "jobs platform"
+
+# HashiCorp (infra tools)
+https://boards.greenhouse.io/hashicorp/rss.xml "jobs infra"
+
+########################################
+# 🔍 CUSTOM SEARCH FEEDS (HIGH POWER)
+########################################
+
+# Hacker News jobs (infra / k8s)
+https://hnrss.org/jobs?q=devops "jobs hn devops"
+https://hnrss.org/jobs?q=kubernetes "jobs hn k8s"
+https://hnrss.org/jobs?q=platform+engineer "jobs hn platform"
+https://hnrss.org/jobs?q=crypto "jobs hn crypto"
+
+# Reddit job scraping (surprisingly good)
+https://www.reddit.com/search.rss?q=remote+devops+job&sort=new "jobs reddit devops"
+https://www.reddit.com/search.rss?q=remote+crypto+jobs&sort=new "jobs reddit crypto"
+https://www.reddit.com/search.rss?q=platform+engineer+remote&sort=new "jobs reddit platform"
+
+########################################
+# 🧬 NICHE / HIGH-SIGNAL SOURCES
+########################################
+
+# Y Combinator jobs (many startups infra-heavy)
+https://www.ycombinator.com/jobs/rss "jobs yc"
+
+# Wellfound (AngelList Talent)
+https://wellfound.com/jobs.rss "jobs startup"
+
+# GitHub jobs-style search via RSS (power move)
+https://hnrss.org/newest?q=hiring+devops "jobs hiring devops"
+https://hnrss.org/newest?q=hiring+platform+engineer "jobs hiring platform"
+
+########################################
+# ⚡ ULTRA TARGETED (YOUR PROFILE)
+########################################
+
+# Crypto infra + rust/go (your lane)
+https://hnrss.org/newest?q=rust+crypto+hiring "jobs rust crypto"
+https://hnrss.org/newest?q=go+infrastructure+hiring "jobs go infra"
+
+# AI infra (GPU / LLM / distributed)
+https://hnrss.org/newest?q=llm+infrastructure+hiring "jobs ai infra"
+https://hnrss.org/newest?q=gpu+inference+hiring "jobs ai gpu"

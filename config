@@ -1,0 +1,127 @@
+# ==========================================================
+# Newsboat Haxor Transparent Purple Theme (Patched)
+# Matches i3 / rofi / taskwarrior purple aesthetic
+# ==========================================================
+
+# ----------------------------
+# Vim-style navigation
+# ----------------------------
+
+# Movement in lists
+bind-key j down feedlist
+bind-key k up feedlist
+bind-key j down articlelist
+bind-key k up articlelist
+bind-key j down searchresultslist
+bind-key k up searchresultslist
+bind-key j down filebrowser
+bind-key k up filebrowser
+bind-key j down dirbrowser
+bind-key k up dirbrowser
+
+# Article scrolling
+bind-key j down article
+bind-key k up article
+
+# Jump to top/bottom
+bind-key g home feedlist
+bind-key G end feedlist
+bind-key g home articlelist
+bind-key G end articlelist
+bind-key g home searchresultslist
+bind-key G end searchresultslist
+bind-key g home article
+bind-key G end article
+
+# Half page movement
+bind-key ^D pagedown feedlist
+bind-key ^U pageup feedlist
+bind-key ^D pagedown articlelist
+bind-key ^U pageup articlelist
+bind-key ^D pagedown article
+bind-key ^U pageup article
+
+# Open / back
+bind-key l open feedlist
+bind-key l open articlelist
+bind-key h quit article
+bind-key h quit articlelist
+
+# Open browser
+bind-key o open-in-browser articlelist
+bind-key o open-in-browser article
+
+# Refresh
+unbind-key R
+bind-key r reload
+bind-key R reload-all
+
+# Quit
+bind-key q quit
+bind-key q quit article
+bind-key q quit articlelist
+bind-key q quit feedlist
+
+# ----------------------------
+# General behavior
+# ----------------------------
+
+show-read-feeds no
+auto-reload yes
+reload-time 30
+confirm-exit no
+max-items 500
+browser "firefox %u"
+
+# ==========================================================
+# COLORS / THEME
+# Transparent background via "default"
+# ==========================================================
+
+# Core UI
+color background          color255 default
+color listnormal          color252 default
+color listnormal_unread   color117 default bold
+color listfocus           color255 color60 bold
+color listfocus_unread    color159 color60 bold
+color info                color189 default bold
+color article             color252 default
+
+# Titles / hints
+color title               color183 default bold
+color hint-key            color121 default bold
+color hint-keys-delimiter color245 default
+color hint-separator      color245 default
+color hint-description    color252 default
+
+# ==========================================================
+# ARTICLE HIGHLIGHTS
+# ==========================================================
+
+# URLs
+highlight article "https?://[^ ]+" color81 default underline
+
+# Reference links [1]
+highlight article "\\[[0-9]+\\]" color141 default bold
+
+# Metadata lines
+highlight article "^Feed:.*"   color183 default bold
+highlight article "^Title:.*"  color183 default bold
+highlight article "^Author:.*" color117 default
+highlight article "^Date:.*"   color245 default
+highlight article "^Link:.*"   color81 default underline
+highlight article "^Flags:.*"  color121 default
+
+# Quote blocks
+highlight article "^>.*" color245 default
+
+# Header labels
+highlight article "^(Feed|Title|Author|Date|Link|Flags):" color141 default bold
+
+# Optional emphasis
+highlight article "\\*[^*]+\\*" color213 default bold
+highlight article "_[^_]+_" color117 default
+
+# ==========================================================
+# END
+# ==========================================================
